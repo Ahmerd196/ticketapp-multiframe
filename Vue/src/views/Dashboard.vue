@@ -1,0 +1,1 @@
+<template><div class="card"><h1>Dashboard</h1><p>Protected content: only visible after login.</p><router-link to="/tickets"><button>Manage Tickets</button></router-link></div></template><script>export default {}</script>

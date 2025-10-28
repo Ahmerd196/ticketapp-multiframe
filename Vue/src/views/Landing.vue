@@ -1,0 +1,1 @@
+<template><div style="text-align:center" class="card"><img src="/assets/hero-wave.svg" alt="hero" style="width:100%"/><h1>Welcome to TicketApp (Vue)</h1><p>Manage tickets simply.</p><div><router-link to="/signup"><button>Get Started</button></router-link> <router-link to="/login"><button>Login</button></router-link></div></div></template><script>export default {}</script>
